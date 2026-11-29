@@ -1,0 +1,11 @@
+# Creative Commons Attribution-ShareAlike 4.0 International
+
+The Ankenning-derived deck in `decks/Ingilizce-Baglamda-Kelimeler.flashpack` is licensed under **CC BY-SA 4.0**, including the Colliculi content adaptation. See the [full license terms](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en).
+
+Required source attribution: **Ankenning vocabulary, https://github.com/xenohunter/ankenning**.
+
+Original publisher: **Phil Filippak**. Colliculi adaptation: **Ahmet Deniz YILMAZ · ADYLabs**, 2026. Adaptation details and source notices are in [ATTRIBUTION.md](ATTRIBUTION.md).
+
+You may share and adapt this material subject to attribution, indication of changes, and ShareAlike. No additional restrictions are imposed. The material is provided without warranty under the license terms.
+
+Original documentation and catalog text contributed to this repository are also licensed under CC BY-SA 4.0. No license is granted here for external decks listed by URL. Their respective authors and terms apply.

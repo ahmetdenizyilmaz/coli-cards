@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-11-29",
+  "repository": "https://github.com/ahmetdenizyilmaz/colliculi-decks",
+  "description": "Colliculi için indirilebilir desteler ve özgün kaynak bağlantıları. Bu katalog bilgi amaçlıdır; uygulamaya tek tek deste dosyaları aktarılır.",
+  "decks": [
+    {
+      "id": "ankenning-en-tr-context",
+      "title": "İngilizce · Bağlamda Kelimeler",
+      "languages": [
+        "en",
+        "tr"
+      ],
+      "audienceLanguage": "tr",
+      "cards": 3311,
+      "topics": 35,
+      "revision": 1,
+      "status": "published",
+      "format": "flashpack",
+      "filename": "Ingilizce-Baglamda-Kelimeler.flashpack",
+      "bytes": 707832,
+      "sha256": "982e4163c7357c6970335a6fce9f6aea715ede6ddc27963508d7ebd499f52c2a",
+      "downloadURL": "https://github.com/ahmetdenizyilmaz/colliculi-decks/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack",
+      "versionedDownloadURL": "https://github.com/ahmetdenizyilmaz/colliculi-decks/releases/download/v2026.11.29/Ingilizce-Baglamda-Kelimeler.flashpack",
+      "sourceURL": "https://github.com/xenohunter/ankenning",
+      "sourceVersion": "2026.11.01",
+      "sourceAuthor": "Phil Filippak",
+      "license": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "notes": "Kaynak kelime verisi yapay zekâ yardımıyla taslak hâline getirilmiş olup insan incelemesi sürmektedir."
+    },
+    {
+      "id": "englishafl-tr-context-phrases",
+      "title": "İngilizce · 750 Kalıp",
+      "languages": [
+        "en",
+        "tr"
+      ],
+      "audienceLanguage": "tr",
+      "cardsInLocalColliculiConversion": 750,
+      "status": "source-link-only",
+      "downloadURL": null,
+      "sourceURL": "https://ankiweb.net/shared/info/1894168800",
+      "sourceUpdated": "2025-02-23",
+      "redistribution": "Yeniden yayımlama izni doğrulanmadı. Özgün yayıncıdan indirilip kişisel kullanım için uygulamaya aktarılabilir."
+    },
+    {
+      "id": "kpss-ankiweb-562403557",
+      "title": "KPSS · Tarih",
+      "languages": [
+        "tr"
+      ],
+      "audienceLanguage": "tr",
+      "cardsInLocalColliculiConversion": 2408,
+      "status": "source-link-only",
+      "downloadURL": null,
+      "sourceURL": "https://ankiweb.net/shared/info/562403557",
+      "sourceUpdated": "2020-04-23",
+      "redistribution": "Yeniden yayımlama izni doğrulanmadı. Özgün yayıncıdan indirilip kişisel kullanım için uygulamaya aktarılabilir."
+    },
+    {
+      "id": "kpss-ankiweb-106862157",
+      "title": "KPSS · Coğrafya",
+      "languages": [
+        "tr"
+      ],
+      "audienceLanguage": "tr",
+      "cardsInLocalColliculiConversion": 1096,
+      "status": "source-link-only",
+      "downloadURL": null,
+      "sourceURL": "https://ankiweb.net/shared/info/106862157",
+      "sourceUpdated": "2020-04-23",
+      "redistribution": "Yeniden yayımlama izni doğrulanmadı. Özgün yayıncıdan indirilip kişisel kullanım için uygulamaya aktarılabilir."
+    },
+    {
+      "id": "kpss-ankiweb-1241860732",
+      "title": "KPSS · Vatandaşlık",
+      "languages": [
+        "tr"
+      ],
+      "audienceLanguage": "tr",
+      "cardsInLocalColliculiConversion": 1184,
+      "status": "source-link-only",
+      "downloadURL": null,
+      "sourceURL": "https://ankiweb.net/shared/info/1241860732",
+      "sourceUpdated": "2020-04-23",
+      "redistribution": "Yeniden yayımlama izni doğrulanmadı. Özgün yayıncıdan indirilip kişisel kullanım için uygulamaya aktarılabilir."
+    }
+  ]
+}
