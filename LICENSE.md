@@ -9,3 +9,5 @@ Original publisher: **Phil Filippak**. Colliculi adaptation: **Ahmet Deniz YILMA
 You may share and adapt this material subject to attribution, indication of changes, and ShareAlike. No additional restrictions are imposed. The material is provided without warranty under the license terms.
 
 Original documentation and catalog text contributed to this repository are also licensed under CC BY-SA 4.0. The original Coli practice packs are provided for download and personal study. Third-party map data retains the terms listed in [ATTRIBUTION.md](ATTRIBUTION.md). External decks listed by URL remain subject to their respective authors’ terms.
+
+The three A1–A2, B1–B2 and C1–C2 vocabulary adaptations are also distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Their individual source licenses, sentence authors and level-profile credits are listed on the cards and in [ATTRIBUTION.md](ATTRIBUTION.md). The TUS study pack and its six original diagrams are available for download and personal study under the same terms as the other original Coli practice packs above.

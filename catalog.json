@@ -1,9 +1,86 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "repository": "https://github.com/ahmetdenizyilmaz/coli-cards",
   "description": "Coli için indirilebilir desteler ve yayıncıların indirme sayfaları.",
   "decks": [
+    {
+      "id": "coli-tus-farmakoloji-kitap-notlari",
+      "title": "TUS Farmakoloji · Kitap ve El Notları",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "TUS-Farmakoloji-Kitap-ve-El-Notlari.flashpack",
+      "audienceLanguage": "tr",
+      "languages": [
+        "tr"
+      ],
+      "revision": 2,
+      "cards": 1790,
+      "topics": 8,
+      "bytes": 1298880,
+      "sha256": "03d80a2ca984430f71d865f7a7e0482cc9dd6130f320fc06d5c2fe65c4b408fb",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10/decks/TUS-Farmakoloji-Kitap-ve-El-Notlari.flashpack"
+    },
+    {
+      "id": "colliculi-english-tr-vocab-a1",
+      "title": "A1–A2 · Kelime Bilgisi",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "Ingilizce-A1-A2-Kelime-Bilgisi.flashpack",
+      "audienceLanguage": "tr",
+      "languages": [
+        "en",
+        "tr"
+      ],
+      "revision": 8,
+      "cards": 2000,
+      "topics": 69,
+      "bytes": 345499,
+      "sha256": "71485babf4f1ee4467b8bb134f458e8413dd9f5848b5f312cfcb44d365d895af",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10/decks/Ingilizce-A1-A2-Kelime-Bilgisi.flashpack",
+      "license": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "colliculi-english-tr-vocab-b1",
+      "title": "B1–B2 · Kelime Bilgisi",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "Ingilizce-B1-B2-Kelime-Bilgisi.flashpack",
+      "audienceLanguage": "tr",
+      "languages": [
+        "en",
+        "tr"
+      ],
+      "revision": 8,
+      "cards": 2000,
+      "topics": 48,
+      "bytes": 452853,
+      "sha256": "27ded06e1c97f11330be9f24d540654d21043f5a1114d0a2532762a5cd6d7edd",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10/decks/Ingilizce-B1-B2-Kelime-Bilgisi.flashpack",
+      "license": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "colliculi-english-tr-vocab-c1",
+      "title": "C1–C2 · Kelime Bilgisi",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "Ingilizce-C1-C2-Kelime-Bilgisi.flashpack",
+      "audienceLanguage": "tr",
+      "languages": [
+        "en",
+        "tr"
+      ],
+      "revision": 8,
+      "cards": 2000,
+      "topics": 50,
+      "bytes": 485730,
+      "sha256": "47c27dd752daee655bee4f11f8357a11e4ac7b68301903f7f346132cee2b80f8",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10/decks/Ingilizce-C1-C2-Kelime-Bilgisi.flashpack",
+      "license": "CC-BY-SA-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
     {
       "id": "ankenning-en-tr-context",
       "title": "İngilizce · Bağlamda Kelimeler",

@@ -1,9 +1,13 @@
 # Coli Cards
 
-Türkçe konuşanlar için İngilizce öğrenme desteleri ve Türkçe KPSS çalışma kaynakları.
+TUS farmakoloji, Türkçe konuşanlar için İngilizce kelime bilgisi ve KPSS çalışma desteleri. Coli’de **Deste ekle** düğmesine dokunup istediğin destenin yanındaki **İndir** seçeneğini kullanabilirsin.
 
 | Deste | Kart | İndir |
 | --- | ---: | --- |
+| TUS Farmakoloji · Kitap ve El Notları | 1790 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10/decks/TUS-Farmakoloji-Kitap-ve-El-Notlari.flashpack) |
+| A1–A2 · Kelime Bilgisi | 2000 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10/decks/Ingilizce-A1-A2-Kelime-Bilgisi.flashpack) |
+| B1–B2 · Kelime Bilgisi | 2000 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10/decks/Ingilizce-B1-B2-Kelime-Bilgisi.flashpack) |
+| C1–C2 · Kelime Bilgisi | 2000 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10/decks/Ingilizce-C1-C2-Kelime-Bilgisi.flashpack) |
 | İngilizce · Bağlamda Kelimeler | 3311 | [⬇ İndir](https://github.com/ahmetdenizyilmaz/coli-cards/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack) |
 | KPSS · Türkçe — Anlam, Dil Bilgisi ve Sözel Mantık | 140 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Turkce-Paragraf.flashpack) |
 | KPSS · Matematik — Problemler, Geometri ve Sayısal Mantık | 150 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Matematik-Problemler.flashpack) |
@@ -17,6 +21,8 @@ Türkçe konuşanlar için İngilizce öğrenme desteleri ve Türkçe KPSS çal�
 Türkçe sorularında beş seçenekten birini belirleyin. Yanıtı açtığınızda doğru seçenek ve gerekçesi görünür. Matematik kartlarının arka yüzünde işlem adımları yer alır. Harita kartlarında işaretli yeri adlandırıp maskeyi açın. İngilizce kelime çiftlerinde iki seçenekten cümleye uyanı bulup Türkçe anlamını ve karşı örneği inceleyin.
 
 **KPSS Lisans kapsamı.** Genel Yetenek için Türkçe ve matematik; Genel Kültür için tarih, Türkiye coğrafyası, temel yurttaşlık bilgisi ve Türkiye ve dünyaya ilişkin kültürel, sosyal ve ekonomik konular yer alır. Harita destesi coğrafyaya ek görsel alıştırma sağlar. Alan Bilgisi ve DHBT ayrı oturumlardır. [ÖSYM 2026 KPSS Lisans Kılavuzu, Tablo 1](https://dokuman.osym.gov.tr/pdfdokuman/2026/KPSS/LISANS/kilavuz_Ld01072026.pdf#page=37).
+
+TUS destesinde sekiz bölümden 1.790 kart ve bu sürüm için çizilen altı şema bulunur. İngilizce düzey destelerinin her birinde 2.000 kart vardır. Ön yüzde sözcüğü örnek cümlede görürsün. Yanıtı açınca cümledeki Türkçe anlamını, cümlenin çevirisini ve varsa diğer anlamlarını okuyabilirsin.
 
 ## İngilizce · Bağlamda Kelimeler
 

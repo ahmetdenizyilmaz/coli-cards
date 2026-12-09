@@ -4,6 +4,8 @@ Topluluk destelerinin dağıtım koşulları 29 Kasım 2026’da kontrol edildi.
 
 | Kaynak | Durum | Dayanak |
 | --- | --- | --- |
+| Coli · TUS Farmakoloji · Kitap ve El Notları | İndirilebilir paket | 1.790 çalışma kartı ve Coli için çizilmiş altı şema. |
+| Coli · A1–A2, B1–B2, C1–C2 Kelime Bilgisi | İndirilebilir paket | Her düzeyde 2.000 kart. Kaynak atıfları kartlarda ve [kaynak kaydında](ATTRIBUTION.md) yer alır. |
 | Coli · Türkçe, Matematik, Tarih, Coğrafya, Yurttaşlık, Genel Kültür, Sık Karıştırılan Kelimeler | İndirilebilir paket | Coli için yazılan sorular, örnek cümleler, cevaplar ve açıklamalar. |
 | Coli · Türkiye’yi Haritada Öğren | İndirilebilir paket | Özgün sorular ve harita çizimleri. Coğrafi veri kaynakları ve lisansları [kaynak kaydında](ATTRIBUTION.md) yer alır. |
 | Ankenning vocabulary | Colliculi paketi yayımlandı | Kaynak verinin CC BY-SA 4.0 lisansı, kaynak atfı ve değişiklik bildirimiyle yeniden paylaşıma izin verir. |
