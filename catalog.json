@@ -27,27 +27,7 @@
       "sourceAuthor": "Phil Filippak",
       "license": "CC-BY-SA-4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "notes": "Kaynak kelime verisi yapay zekâ yardımıyla taslak hâline getirilmiş olup insan incelemesi sürmektedir.",
-      "previews": [
-        {
-          "id": "ankenning-word-luck",
-          "front": "luck\nGood luck on your exam!",
-          "answer": "şans",
-          "explanation": "Sınavında bol şans!"
-        },
-        {
-          "id": "ankenning-word-visit-n",
-          "front": "visit\nThank you for your visit.",
-          "answer": "ziyaret",
-          "explanation": "Ziyaretiniz için teşekkürler."
-        },
-        {
-          "id": "ankenning-word-borrow",
-          "front": "borrow\nCan I borrow your pen?",
-          "answer": "ödünç almak",
-          "explanation": "Kalemini ödünç alabilir miyim?"
-        }
-      ]
+      "notes": "Kaynak kelime verisi yapay zekâ yardımıyla taslak hâline getirilmiş olup insan incelemesi sürmektedir."
     },
     {
       "id": "englishafl-tr-context-phrases",
@@ -108,7 +88,7 @@
     },
     {
       "id": "coli-kpss-turkce-paragraf",
-      "title": "KPSS · Türkçe — Paragraf ve Anlam",
+      "title": "KPSS · Türkçe — Anlam, Dil Bilgisi ve Sözel Mantık",
       "status": "published",
       "format": "flashpack",
       "filename": "KPSS-Turkce-Paragraf.flashpack",
@@ -116,37 +96,17 @@
       "languages": [
         "tr"
       ],
-      "revision": 1,
-      "cards": 60,
-      "topics": 10,
-      "bytes": 18945,
-      "sha256": "e66d82a66ef281041b3807b0deadb6ade6cd9e2687d17ad454a100ebebbb4459",
-      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/decks/KPSS-Turkce-Paragraf.flashpack",
-      "contentReviewedOn": "2026-12-09",
-      "previews": [
-        {
-          "id": "turkce-dizenin-ilk-hali",
-          "front": "Bir şairin müsveddelerini karıştırırken bazı dizelerin birkaç kez silinip ilk hâliyle bırakıldığını gördüm. Basılı kitabı okuyunca o dize sanki ilk seferde öylece kâğıda düşmüş gibi geliyor insana. Oysa şair, başka türlü söylemenin yollarını denedikten sonra ilk söze dönmüş.\n\nBu parçanın ana düşüncesi hangisidir?\nA) Bir dizenin kendiliğinden söylenmiş gibi durması, ardındaki uzun arayışı gizleyebilir.\nB) Bir şairin ilk bulduğu söyleyiş, sonradan denediği söyleyişlerden genellikle daha güçlüdür.",
-          "answer": "A) Bir dizenin kendiliğinden söylenmiş gibi durması, ardındaki uzun arayışı gizleyebilir.",
-          "explanation": "“Başka türlü söylemenin yollarını denedikten sonra” sözü, son biçimin görünmeyen bir seçim sürecinden geçtiğini gösterir."
-        },
-        {
-          "id": "turkce-kopru-taslari",
-          "front": "Köprünün döşeme taşları onarım için sökülmeden önce numaralandırılmış. _____. Taşlar, iş bitince bu çizime bakılarak birer birer yerine konmuş. Köprünün ortasındaki koyu taşı bugün hâlâ eski fotoğraftaki yerinde görebiliyoruz.\n\nBoşluğa hangi cümle getirilmelidir?\nA) Taşların altındaki zeminin yeniden düzlenmesi günler sürmüş.\nB) Her numaranın köprüdeki yeri bir plana işlenmiş.",
-          "answer": "B) Her numaranın köprüdeki yeri bir plana işlenmiş.",
-          "explanation": "“Bu çizime bakılarak” sözü, önceki cümlede bir çizimden söz edilmesini gerektirir. Numaraları gösteren plan, koyu taşın nasıl yerine konduğunu da açıklar."
-        },
-        {
-          "id": "turkce-vardiya-listesi",
-          "front": "Bir atölyede pazartesiden perşembeye kadar her gün başka biri nöbet tutacak. Melis, Onur’dan önce, Pınar’dan sonra nöbetçi olacak. Rıza salı günü nöbet tutacak.\n\nÇarşamba günkü nöbet kime düşer?\nA) Pınar’a\nB) Melis’e",
-          "answer": "B) Melis’e",
-          "explanation": "“Rıza salı günü” nöbetçidir. Kalan pazartesi, çarşamba ve perşembe günlerine Pınar, Melis ve Onur bu sırayla yerleşir."
-        }
-      ]
+      "revision": 2,
+      "cards": 140,
+      "topics": 20,
+      "bytes": 39227,
+      "sha256": "42e396607914c314a514c4936b5f51348743c6e53e24878707f669a7718a2272",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Turkce-Paragraf.flashpack",
+      "contentReviewedOn": "2026-12-09"
     },
     {
       "id": "coli-kpss-matematik-problemler",
-      "title": "KPSS · Matematik — Problem Çözme",
+      "title": "KPSS · Matematik — Problemler, Geometri ve Sayısal Mantık",
       "status": "published",
       "format": "flashpack",
       "filename": "KPSS-Matematik-Problemler.flashpack",
@@ -154,33 +114,85 @@
       "languages": [
         "tr"
       ],
+      "revision": 2,
+      "cards": 150,
+      "topics": 24,
+      "bytes": 28619,
+      "sha256": "4ced1d0d5c7609164267f882d2de2a88474c2efd06a8c61b1b4df7c262e2ec29",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Matematik-Problemler.flashpack",
+      "contentReviewedOn": "2026-12-09"
+    },
+    {
+      "id": "coli-kpss-tarih-konu",
+      "title": "KPSS · Tarih",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "KPSS-Tarih-Konu.flashpack",
+      "audienceLanguage": "tr",
+      "languages": [
+        "tr"
+      ],
       "revision": 1,
-      "cards": 60,
+      "cards": 162,
+      "topics": 7,
+      "bytes": 30154,
+      "sha256": "8d437997cab5771ee44bc15015290da6c2fc1530515c9301d4d91c88155e0cff",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Tarih-Konu.flashpack",
+      "contentReviewedOn": "2026-12-09"
+    },
+    {
+      "id": "coli-kpss-turkiye-cografyasi",
+      "title": "KPSS · Türkiye Coğrafyası",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "KPSS-Turkiye-Cografyasi.flashpack",
+      "audienceLanguage": "tr",
+      "languages": [
+        "tr"
+      ],
+      "revision": 1,
+      "cards": 125,
       "topics": 14,
-      "bytes": 13537,
-      "sha256": "d3ee4c37d85eb3302c8f9ec8edf20618d0001b3e4095a236e5c894daf99811dd",
-      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/decks/KPSS-Matematik-Problemler.flashpack",
-      "contentReviewedOn": "2026-12-09",
-      "previews": [
-        {
-          "id": "matematik-sayfa-numaralari",
-          "front": "Bir kitabın sayfaları 1’den başlayarak numaralandırılıyor. Sayfa numaralarının yazımında toplam 852 rakam kullanıldığına göre kitap kaç sayfadır?",
-          "answer": "320 sayfa",
-          "explanation": "1–9 arasındaki sayfalar için 9, 10–99 arasındakiler için 180 rakam gerekir. Geriye 852 − 189 = 663 rakam kalır. Bunlarla 663 ÷ 3 = 221 sayfa daha numaralandırılır. Son sayfa 99 + 221 = 320’dir."
-        },
-        {
-          "id": "matematik-iki-urun-kar",
-          "front": "Bir esnaf iki ürünü de 960 TL’ye satıyor. İlk satışta maliyet üzerinden %20 kâr, ikincisinde %20 zarar ediyor. İki satışın toplamında maliyet üzerinden yüzde kaç zarar eder?",
-          "answer": "%4 zarar",
-          "explanation": "İlk ürünün maliyeti 960 ÷ 1,20 = 800 TL, ikincisininki 960 ÷ 0,80 = 1.200 TL’dir. Toplam maliyet 2.000 TL, gelir 1.920 TL’dir. Zarar oranı 80 / 2.000 = %4’tür."
-        },
-        {
-          "id": "matematik-kavsak-yollar",
-          "front": "Kareli bir krokide A’dan B’ye en kısa yoldan gitmek için 3 adım doğuya, 2 adım kuzeye ilerlemek gerekiyor. A’nın 1 adım doğusunda ve 1 adım kuzeyindeki kavşak kapalıdır. Bu kavşağa uğramayan kaç farklı en kısa yol vardır?",
-          "answer": "4 yol",
-          "explanation": "Engel olmasa 5 adımın 2’sinin kuzey yönünde seçilmesiyle 10 yol elde edilir. Kapalı kavşağa 2 yoldan, oradan B’ye 3 yoldan gidilebilir. Elenen yol sayısı 2 × 3 = 6’dır. Geriye 4 yol kalır."
-        }
-      ]
+      "bytes": 26118,
+      "sha256": "8ad798e48e8cbe5365550569565f188a862b445cf1b1f266efaeadd7a7cceb40",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Turkiye-Cografyasi.flashpack",
+      "contentReviewedOn": "2026-12-09"
+    },
+    {
+      "id": "coli-kpss-temel-yurttaslik",
+      "title": "KPSS · Temel Yurttaşlık Bilgisi",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "KPSS-Temel-Yurttaslik.flashpack",
+      "audienceLanguage": "tr",
+      "languages": [
+        "tr"
+      ],
+      "revision": 1,
+      "cards": 140,
+      "topics": 7,
+      "bytes": 26109,
+      "sha256": "fbb0aba7b1aeb7085fb0489a28d395086e174ff80735f9b4c41bd35241d8b1c4",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Temel-Yurttaslik.flashpack",
+      "contentReviewedOn": "2026-12-09"
+    },
+    {
+      "id": "coli-kpss-genel-kultur",
+      "title": "KPSS · Türkiye ve Dünya — Genel Kültür",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "KPSS-Genel-Kultur.flashpack",
+      "audienceLanguage": "tr",
+      "languages": [
+        "tr"
+      ],
+      "revision": 1,
+      "cards": 64,
+      "topics": 14,
+      "bytes": 13699,
+      "sha256": "839f1f274a065524ef8d4623ede2fb0cbba8a0295eecce26f803e6f44f1370e6",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Genel-Kultur.flashpack",
+      "contentReviewedOn": "2026-12-09"
     },
     {
       "id": "coli-kpss-turkiye-haritasi",
@@ -197,31 +209,8 @@
       "topics": 6,
       "bytes": 5585325,
       "sha256": "51c6e9be528350479095348a6371e6511a4af1354a5a763e187da4239d0b67d9",
-      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/decks/KPSS-Turkiye-Haritasi.flashpack",
-      "contentReviewedOn": "2026-12-09",
-      "previews": [
-        {
-          "id": "harita-bafa",
-          "front": "Söke Ovası’nın güneydoğusunda, Ege kıyısının gerisindeki göl hangisidir?",
-          "answer": "Bafa Gölü",
-          "explanation": "Büyük Menderes’in taşıdığı alüvyonlar eski bir körfezin denizle bağlantısını kesmiştir.",
-          "imageURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/onizleme/haritalar/onizleme-yer-07.png"
-        },
-        {
-          "id": "harita-gulek",
-          "front": "Tarsus’tan Pozantı’ya çıkarken Toroslar hangi geçitle aşılır?",
-          "answer": "Gülek Boğazı",
-          "explanation": "Çukurova’yı İç Anadolu’ya bağlayan yol bu boğazdan geçer. Sertavul Geçidi daha batıdadır.",
-          "imageURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/onizleme/haritalar/onizleme-yer-16.png"
-        },
-        {
-          "id": "harita-kapidag",
-          "front": "Erdek ile Bandırma körfezleri arasında kıyıya dar bir boyunla bağlanan yarımada hangisidir?",
-          "answer": "Kapıdağ Yarımadası",
-          "explanation": "Bir adanın kıyı birikintileriyle ana karaya bağlanması sonucu oluşmuştur. Bu yer şekline tombolo denir.",
-          "imageURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/onizleme/haritalar/onizleme-yer-39.png"
-        }
-      ]
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Turkiye-Haritasi.flashpack",
+      "contentReviewedOn": "2026-12-09"
     },
     {
       "id": "coli-ingilizce-karistirilan-kelimeler",
@@ -239,28 +228,8 @@
       "topics": 6,
       "bytes": 17065,
       "sha256": "59afcdfa78d99db4206cc6aa2d869ebd5d2be48cac0831a640d7309381e4a962",
-      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/decks/Ingilizce-Karistirilan-Kelimeler.flashpack",
-      "contentReviewedOn": "2026-12-09",
-      "previews": [
-        {
-          "id": "kelimeler-borrow-lend",
-          "front": "I forgot my ticket at home. Could I ___ your travel card until tomorrow?\n\nborrow   /   lend",
-          "answer": "borrow — ödünç almak",
-          "explanation": "I forgot my ticket at home. Could I borrow your travel card until tomorrow?\n\nBiletimi evde unuttum. Ulaşım kartını yarına kadar ödünç alabilir miyim?\n\nBorrow, bir şeyi geri vermek üzere ödünç almaktır. Lend, bir şeyi başkasına ödünç vermektir.\n\nCan you lend me your spare key?\nYedek anahtarını bana ödünç verir misin?"
-        },
-        {
-          "id": "kelimeler-infer-imply",
-          "front": "From the muddy footprints, the guard could ___ that someone had just come in.\n\ninfer   /   imply",
-          "answer": "infer — çıkarımda bulunmak",
-          "explanation": "From the muddy footprints, the guard could infer that someone had just come in.\n\nGüvenlik görevlisi, çamurlu ayak izlerinden birinin az önce içeri girdiği sonucuna varabilirdi.\n\nInfer, bir ipucundan sonuç çıkarmaktır. Imply bir şeyi dolaylı biçimde anlatmak ya da düşündürmek demektir.\n\nHer message implied that the meeting might be cancelled.\nMesajı, toplantının iptal edilebileceğini düşündürüyordu."
-        },
-        {
-          "id": "kelimeler-complement-compliment",
-          "front": "The tart cherries ___ the rich chocolate by balancing its sweetness.\n\ncomplement   /   compliment",
-          "answer": "complement — tamamlamak",
-          "explanation": "The tart cherries complement the rich chocolate by balancing its sweetness.\n\nVişneler, yoğun çikolatanın tatlılığını dengeleyip lezzetini tamamlıyor.\n\nComplement iki unsurun birbirine yakışmasını anlatır. Compliment birine iltifat etmektir.\n\nThe guests complimented the chef on the dessert.\nKonuklar, tatlıyı çok beğendiklerini söyleyerek aşçıyı övdüler."
-        }
-      ]
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/Ingilizce-Karistirilan-Kelimeler.flashpack",
+      "contentReviewedOn": "2026-12-09"
     }
   ]
 }

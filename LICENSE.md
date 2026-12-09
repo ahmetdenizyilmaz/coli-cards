@@ -8,4 +8,4 @@ Original publisher: **Phil Filippak**. Colliculi adaptation: **Ahmet Deniz YILMA
 
 You may share and adapt this material subject to attribution, indication of changes, and ShareAlike. No additional restrictions are imposed. The material is provided without warranty under the license terms.
 
-Original documentation and catalog text contributed to this repository are also licensed under CC BY-SA 4.0. The four original Coli practice packs are provided for download and personal study. Third-party map data retains the terms listed in [ATTRIBUTION.md](ATTRIBUTION.md). External decks listed by URL remain subject to their respective authors’ terms.
+Original documentation and catalog text contributed to this repository are also licensed under CC BY-SA 4.0. The original Coli practice packs are provided for download and personal study. Third-party map data retains the terms listed in [ATTRIBUTION.md](ATTRIBUTION.md). External decks listed by URL remain subject to their respective authors’ terms.

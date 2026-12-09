@@ -2,15 +2,21 @@
 
 Türkçe konuşanlar için İngilizce öğrenme desteleri ve Türkçe KPSS çalışma kaynakları.
 
-| Deste | Kart | Ön izleme | Son içerik kontrolü | İndir |
-| --- | ---: | --- | --- | --- |
-| İngilizce · Bağlamda Kelimeler | 3311 | [3 kart](onizleme/baglamda-kelimeler.md) | — | [.flashpack](https://github.com/ahmetdenizyilmaz/coli-cards/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack) |
-| KPSS · Türkçe — Paragraf ve Anlam | 60 | [3 kart](onizleme/turkce.md) | 9 Aralık 2026 | [.flashpack](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/decks/KPSS-Turkce-Paragraf.flashpack) |
-| KPSS · Matematik — Problem Çözme | 60 | [3 kart](onizleme/matematik.md) | 9 Aralık 2026 | [.flashpack](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/decks/KPSS-Matematik-Problemler.flashpack) |
-| KPSS · Türkiye’yi Haritada Öğren | 40 | [3 kart](onizleme/harita.md) | 9 Aralık 2026 | [.flashpack](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/decks/KPSS-Turkiye-Haritasi.flashpack) |
-| İngilizce · Sık Karıştırılan Kelimeler | 60 | [3 kart](onizleme/kelimeler.md) | 9 Aralık 2026 | [.flashpack](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/decks/Ingilizce-Karistirilan-Kelimeler.flashpack) |
+| Deste | Kart | İndir |
+| --- | ---: | --- |
+| İngilizce · Bağlamda Kelimeler | 3311 | [⬇ İndir](https://github.com/ahmetdenizyilmaz/coli-cards/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack) |
+| KPSS · Türkçe — Anlam, Dil Bilgisi ve Sözel Mantık | 140 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Turkce-Paragraf.flashpack) |
+| KPSS · Matematik — Problemler, Geometri ve Sayısal Mantık | 150 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Matematik-Problemler.flashpack) |
+| KPSS · Tarih | 162 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Tarih-Konu.flashpack) |
+| KPSS · Türkiye Coğrafyası | 125 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Turkiye-Cografyasi.flashpack) |
+| KPSS · Temel Yurttaşlık Bilgisi | 140 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Temel-Yurttaslik.flashpack) |
+| KPSS · Türkiye ve Dünya — Genel Kültür | 64 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Genel-Kultur.flashpack) |
+| KPSS · Türkiye’yi Haritada Öğren | 40 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Turkiye-Haritasi.flashpack) |
+| İngilizce · Sık Karıştırılan Kelimeler | 60 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/Ingilizce-Karistirilan-Kelimeler.flashpack) |
 
-Paragraf kartlarında iki yorumdan metnin desteklediğini seçin. Matematik kartlarının arka yüzünde işlem adımları yer alır. Harita kartlarında işaretli yeri adlandırıp maskeyi açın. İngilizce kelime çiftlerinde iki seçenekten cümleye uyanı bulup Türkçe anlamını ve karşı örneği inceleyin.
+Türkçe sorularında beş seçenekten birini belirleyin. Yanıtı açtığınızda doğru seçenek ve gerekçesi görünür. Matematik kartlarının arka yüzünde işlem adımları yer alır. Harita kartlarında işaretli yeri adlandırıp maskeyi açın. İngilizce kelime çiftlerinde iki seçenekten cümleye uyanı bulup Türkçe anlamını ve karşı örneği inceleyin.
+
+**KPSS Lisans kapsamı.** Genel Yetenek için Türkçe ve matematik; Genel Kültür için tarih, Türkiye coğrafyası, temel yurttaşlık bilgisi ve Türkiye ve dünyaya ilişkin kültürel, sosyal ve ekonomik konular yer alır. Harita destesi coğrafyaya ek görsel alıştırma sağlar. Alan Bilgisi ve DHBT ayrı oturumlardır. [ÖSYM 2026 KPSS Lisans Kılavuzu, Tablo 1](https://dokuman.osym.gov.tr/pdfdokuman/2026/KPSS/LISANS/kilavuz_Ld01072026.pdf#page=37).
 
 ## İngilizce · Bağlamda Kelimeler
 
@@ -21,7 +27,7 @@ Kaynak **[Ankenning](https://github.com/xenohunter/ankenning)**, hazırlayan **P
 ## Coli’ye ekleme
 
 1. Coli’de **Desteler → Deste ekle** seçeneğine dokunun. GitHub adresi hazır gelir. Kataloğu **+ → GitHub veya indirme bağlantısı** yolundan da açabilirsiniz.
-2. Listeden bir deste seçin. Yayıncıdan indirilen `.apkg` dosyalarını **Dosyalardan içe aktar** ile açabilirsiniz.
+2. İstediğiniz destenin yanındaki **İndir** düğmesine dokunun. Daha önce indirdiğiniz Türkçe destesini yeni sürüme geçirmek için aynı desteyi yeniden indirip **Yüklü desteyi değiştir** seçeneğini onaylayın. Yayıncıdan indirilen `.apkg` dosyalarını **Dosyalardan içe aktar** ile açabilirsiniz.
 3. İçe aktarma ekranını kontrol edip onaylayın. İndirilen kartlar çevrimdışı çalışır.
 
 ```text
@@ -53,6 +59,6 @@ Uygulama deste listesini [catalog.json](catalog.json) dosyasından alır.
 
 ## English
 
-Five downloadable decks for Turkish-speaking learners, with three sample cards each. The four original packs cover Turkish reading, mathematical problem-solving, map identification and commonly confused English words. The separate KPSS publisher links lead to Turkish community decks from 2020.
+Download Coli study decks from the table above. The original KPSS packs cover the Lisans Genel Yetenek and Genel Kültür subjects. The separate KPSS publisher links lead to Turkish community decks from 2020.
 
 Maintained by **Ahmet Deniz YILMAZ · ADYLabs**. [Attribution and adaptation details](ATTRIBUTION.md) · [License](LICENSE.md).
