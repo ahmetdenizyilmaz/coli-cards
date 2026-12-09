@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-29",
-  "repository": "https://github.com/ahmetdenizyilmaz/colliculi-decks",
-  "description": "Colliculi için indirilebilir desteler ve özgün kaynak bağlantıları. Bu katalog bilgi amaçlıdır; uygulamaya tek tek deste dosyaları aktarılır.",
+  "updated": "2026-12-09",
+  "repository": "https://github.com/ahmetdenizyilmaz/coli-cards",
+  "description": "Coli için indirilebilir desteler ve yayıncıların indirme sayfaları.",
   "decks": [
     {
       "id": "ankenning-en-tr-context",
@@ -20,8 +20,8 @@
       "filename": "Ingilizce-Baglamda-Kelimeler.flashpack",
       "bytes": 707832,
       "sha256": "982e4163c7357c6970335a6fce9f6aea715ede6ddc27963508d7ebd499f52c2a",
-      "downloadURL": "https://github.com/ahmetdenizyilmaz/colliculi-decks/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack",
-      "versionedDownloadURL": "https://github.com/ahmetdenizyilmaz/colliculi-decks/releases/download/v2026.11.29/Ingilizce-Baglamda-Kelimeler.flashpack",
+      "downloadURL": "https://github.com/ahmetdenizyilmaz/coli-cards/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack",
+      "versionedDownloadURL": "https://github.com/ahmetdenizyilmaz/coli-cards/releases/download/v2026.11.29/Ingilizce-Baglamda-Kelimeler.flashpack",
       "sourceURL": "https://github.com/xenohunter/ankenning",
       "sourceVersion": "2026.11.01",
       "sourceAuthor": "Phil Filippak",

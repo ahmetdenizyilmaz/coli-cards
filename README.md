@@ -1,34 +1,34 @@
-# Colliculi Desteleri
+# Coli Cards
 
 Türkçe konuşanlar için İngilizce öğrenme desteleri ve Türkçe KPSS çalışma kaynakları.
 
-**[İngilizce kelime destesini indir · 3.311 kart · 0,71 MB](https://github.com/ahmetdenizyilmaz/colliculi-decks/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack)**
+**[İngilizce kelime destesini indir · 3.311 kart · 0,71 MB](https://github.com/ahmetdenizyilmaz/coli-cards/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack)**
 
 ## Yayımlanan deste
 
 | Deste | İçerik | Dil | İndir |
 | --- | --- | --- | --- |
-| İngilizce · Bağlamda Kelimeler | 3.311 kart, 35 konu | İngilizce ve Türkçe | [.flashpack](https://github.com/ahmetdenizyilmaz/colliculi-decks/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack) |
+| İngilizce · Bağlamda Kelimeler | 3.311 kart, 35 konu | İngilizce ve Türkçe | [.flashpack](https://github.com/ahmetdenizyilmaz/coli-cards/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack) |
 
 Ön yüzde İngilizce kelime ve kelimenin geçtiği bir cümle gösterilir. Yanıtı açınca önce kelimenin o cümledeki Türkçe karşılığı, ardından cümlenin Türkçe çevirisi görünür. Kaynakta yer alan diğer kullanımlar **Şu anlamlara da gelir** bölümünde örnekleriyle gösterilir. Ses ve telaffuz içeriği içermez. Konular arasında günlük yaşam, iş, eğitim, sağlık, seyahat ve teknoloji bulunur.
 
 Kaynak **[Ankenning](https://github.com/xenohunter/ankenning)**, hazırlayan **Phil Filippak**, veri sürümü **2026.11.01**. Kaynak ve bu Colliculi uyarlaması **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)** lisanslıdır. Yayıncı, kelime verisinin yapay zekâ yardımıyla taslak hâline getirildiğini ve insan incelemesinin sürdüğünü belirtiyor. [Kaynak ve değişiklik kaydı](ATTRIBUTION.md).
 
-## Colliculi'ye ekleme
+## Coli’ye ekleme
 
-1. Colliculi'de **Desteler → + → GitHub veya indirme bağlantısı** yolunu açın. Uygulama İngilizceyse **GitHub or download link** seçeneğini kullanın.
-2. Aşağıdaki bağlantıyı yapıştırıp desteyi indirin.
+1. Coli’de **Desteler → Deste ekle** seçeneğine dokunun. GitHub adresi hazır gelir. Kataloğu **+ → GitHub veya indirme bağlantısı** yolundan da açabilirsiniz.
+2. Listeden bir deste seçin. Yayıncıdan indirilen `.apkg` dosyalarını **Dosyalardan içe aktar** ile açabilirsiniz.
 3. İçe aktarma ekranını kontrol edip onaylayın. İndirilen kartlar çevrimdışı çalışır.
 
 ```text
-https://github.com/ahmetdenizyilmaz/colliculi-decks/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack
+https://github.com/ahmetdenizyilmaz/coli-cards
 ```
 
 Dosyayı iPhone'un **Dosyalar** uygulamasına indirerek **Dosyalardan içe aktar / Import from Files** seçeneğini de kullanabilirsiniz.
 
-Bu bağlantı en son yayımlanan paketi indirir. Güncellemeler için bağlantıyı yeniden içe aktarın. [Bu sürümün sabit bağlantısı](https://github.com/ahmetdenizyilmaz/colliculi-decks/releases/download/v2026.11.29/Ingilizce-Baglamda-Kelimeler.flashpack) ve [SHA-256 özeti](SHA256SUMS.txt) de mevcuttur.
+[İngilizce kelime paketinin sabit indirme bağlantısı](https://github.com/ahmetdenizyilmaz/coli-cards/releases/download/v2026.11.29/Ingilizce-Baglamda-Kelimeler.flashpack) ve [SHA-256 özeti](SHA256SUMS.txt).
 
-## Diğer deste kaynakları
+## Türkçe KPSS desteleri ve diğer yayıncı bağlantıları
 
 Aşağıdaki dört destenin dosyaları burada yayımlanmamıştır. Kaynak açıklamalarında yeniden paylaşım izni bulunamadı. [AnkiWeb'in Shared Deck License koşulları](https://ankiweb.net/account/terms), kişisel çalışmaya izin verir ve yeniden yayımlama için hak sahibinin açık iznini gerektirir. İlgili kaynaktan `.apkg` dosyasını indirip Colliculi'de **Dosyalardan içe aktar / Import from Files** ile kullanabilirsiniz.
 
@@ -43,9 +43,9 @@ KPSS kaynakları 2020 tarihli topluluk desteleridir. Mevzuat, kurum bilgileri ve
 
 ## Hata bildirme
 
-Yazım, çeviri veya içerik hataları için [Issues](https://github.com/ahmetdenizyilmaz/colliculi-decks/issues/new) üzerinden bildirim açın. Deste adı, kart kimliği ve önerdiğiniz düzeltmeyi ekleyin. Kart kimliğini Colliculi'deki kart ayrıntılarından bulabilirsiniz.
+Yazım, çeviri veya içerik hataları için [Issues](https://github.com/ahmetdenizyilmaz/coli-cards/issues/new) üzerinden bildirim açın. Deste adı, kart kimliği ve önerdiğiniz düzeltmeyi ekleyin. Kart kimliğini Colliculi'deki kart ayrıntılarından bulabilirsiniz.
 
-Makine tarafından okunabilir liste [catalog.json](catalog.json) dosyasındadır. Güncel sürümde Colliculi'ye tek tek `.flashpack` bağlantıları aktarılır.
+Uygulama deste listesini [catalog.json](catalog.json) dosyasından alır.
 
 ## English
 

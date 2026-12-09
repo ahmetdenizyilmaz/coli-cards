@@ -6,7 +6,7 @@
 
 Colliculi → Desteler → + → GitHub veya indirme bağlantısı. İçe aktarmak için `.flashpack` dosyasının indirme bağlantısını kullanın.
 
-Kaynak **Ankenning vocabulary · Phil Filippak**, veri sürümü **2026.11.01**, lisans **CC BY-SA 4.0**. Colliculi uyarlaması **Ahmet Deniz YILMAZ · ADYLabs**. [Kaynak ve değişiklik kaydı](https://github.com/ahmetdenizyilmaz/colliculi-decks/blob/main/ATTRIBUTION.md).
+Kaynak **Ankenning vocabulary · Phil Filippak**, veri sürümü **2026.11.01**, lisans **CC BY-SA 4.0**. Colliculi uyarlaması **Ahmet Deniz YILMAZ · ADYLabs**. [Kaynak ve değişiklik kaydı](https://github.com/ahmetdenizyilmaz/coli-cards/blob/main/ATTRIBUTION.md).
 
 Diğer dört İngilizce/KPSS destesinin özgün indirme sayfaları README'de bulunur. Yeniden dağıtım izni doğrulanmadığından bu sürüm onların dosyalarını içermez.
 
