@@ -1,5 +1,11 @@
 # Kaynak ve değişiklik kaydı
 
+## Yeni çalışma desteleri
+
+Türkçe paragraflar, matematik problemleri, İngilizce örnekler ve harita soruları Coli için yazıldı. KPSS kapsamı ve soru üslubu için [ÖSYM test kapsamı](https://dokuman.osym.gov.tr/pdfdokuman/2020/KPSS/DHBT/lisanskilavuz02022021.pdf#page=45) ile [2024 Genel Yetenek ve Genel Kültür kitapçığı](https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/LISANS/GYGK14072024.pdf) incelendi. Bunlar özgün alıştırmalardır.
+
+Haritalar Coli için çizildi. Sınırlar, göller, akarsular ve gölgeli rölyef [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) kamu malı verilerine dayanır. Yer adları ve konumlar [GeoNames](https://www.geonames.org/) verilerinden alınmıştır ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Bu veriler kırpılmış, yeniden çizilmiş ve etiketlenmiştir. Coğrafi kaynaklar ayrıca kartların içinde yer alır.
+
 ## İngilizce · Bağlamda Kelimeler
 
 - Özgün çalışma: **Ankenning vocabulary, https://github.com/xenohunter/ankenning**.

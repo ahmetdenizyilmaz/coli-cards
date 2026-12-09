@@ -2,13 +2,17 @@
 
 Türkçe konuşanlar için İngilizce öğrenme desteleri ve Türkçe KPSS çalışma kaynakları.
 
-**[İngilizce kelime destesini indir · 3.311 kart · 0,71 MB](https://github.com/ahmetdenizyilmaz/coli-cards/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack)**
+| Deste | Kart | Ön izleme | Son içerik kontrolü | İndir |
+| --- | ---: | --- | --- | --- |
+| İngilizce · Bağlamda Kelimeler | 3311 | [3 kart](onizleme/baglamda-kelimeler.md) | — | [.flashpack](https://github.com/ahmetdenizyilmaz/coli-cards/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack) |
+| KPSS · Türkçe — Paragraf ve Anlam | 60 | [3 kart](onizleme/turkce.md) | 9 Aralık 2026 | [.flashpack](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/decks/KPSS-Turkce-Paragraf.flashpack) |
+| KPSS · Matematik — Problem Çözme | 60 | [3 kart](onizleme/matematik.md) | 9 Aralık 2026 | [.flashpack](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/decks/KPSS-Matematik-Problemler.flashpack) |
+| KPSS · Türkiye’yi Haritada Öğren | 40 | [3 kart](onizleme/harita.md) | 9 Aralık 2026 | [.flashpack](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/decks/KPSS-Turkiye-Haritasi.flashpack) |
+| İngilizce · Sık Karıştırılan Kelimeler | 60 | [3 kart](onizleme/kelimeler.md) | 9 Aralık 2026 | [.flashpack](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09/decks/Ingilizce-Karistirilan-Kelimeler.flashpack) |
 
-## Yayımlanan deste
+Paragraf kartlarında iki yorumdan metnin desteklediğini seçin. Matematik kartlarının arka yüzünde işlem adımları yer alır. Harita kartlarında işaretli yeri adlandırıp maskeyi açın. İngilizce kelime çiftlerinde iki seçenekten cümleye uyanı bulup Türkçe anlamını ve karşı örneği inceleyin.
 
-| Deste | İçerik | Dil | İndir |
-| --- | --- | --- | --- |
-| İngilizce · Bağlamda Kelimeler | 3.311 kart, 35 konu | İngilizce ve Türkçe | [.flashpack](https://github.com/ahmetdenizyilmaz/coli-cards/releases/latest/download/Ingilizce-Baglamda-Kelimeler.flashpack) |
+## İngilizce · Bağlamda Kelimeler
 
 Ön yüzde İngilizce kelime ve kelimenin geçtiği bir cümle gösterilir. Yanıtı açınca önce kelimenin o cümledeki Türkçe karşılığı, ardından cümlenin Türkçe çevirisi görünür. Kaynakta yer alan diğer kullanımlar **Şu anlamlara da gelir** bölümünde örnekleriyle gösterilir. Ses ve telaffuz içeriği içermez. Konular arasında günlük yaşam, iş, eğitim, sağlık, seyahat ve teknoloji bulunur.
 
@@ -49,6 +53,6 @@ Uygulama deste listesini [catalog.json](catalog.json) dosyasından alır.
 
 ## English
 
-Public Colliculi deck downloads for Turkish-speaking learners. The hosted English vocabulary pack contains 3,311 cards in 35 topics, with English sentences and contextual Turkish meanings. Four additional English/KPSS decks are listed as original-source links pending redistribution permission. The KPSS sources are in Turkish and were last updated in 2020.
+Five downloadable decks for Turkish-speaking learners, with three sample cards each. The four original packs cover Turkish reading, mathematical problem-solving, map identification and commonly confused English words. The separate KPSS publisher links lead to Turkish community decks from 2020.
 
 Maintained by **Ahmet Deniz YILMAZ · ADYLabs**. [Attribution and adaptation details](ATTRIBUTION.md) · [License](LICENSE.md).

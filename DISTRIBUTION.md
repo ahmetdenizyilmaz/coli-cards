@@ -1,9 +1,11 @@
 # Dağıtım kaydı
 
-Kontrol tarihi: 29 Kasım 2026.
+Topluluk destelerinin dağıtım koşulları 29 Kasım 2026’da kontrol edildi. Dört özgün Coli destesi 9 Aralık 2026’da eklendi.
 
 | Kaynak | Durum | Dayanak |
 | --- | --- | --- |
+| Coli · Paragraf ve Anlam, Problem Çözme, Sık Karıştırılan Kelimeler | İndirilebilir paket | Coli için yazılan sorular, örnek cümleler, cevaplar ve açıklamalar. |
+| Coli · Türkiye’yi Haritada Öğren | İndirilebilir paket | Özgün sorular ve harita çizimleri. Coğrafi veri kaynakları ve lisansları [kaynak kaydında](ATTRIBUTION.md) yer alır. |
 | Ankenning vocabulary | Colliculi paketi yayımlandı | Kaynak verinin CC BY-SA 4.0 lisansı, kaynak atfı ve değişiklik bildirimiyle yeniden paylaşıma izin verir. |
 | EnglishAFL · English 750 Phrases | Özgün kaynak bağlantısı | Deste açıklamasında ek yeniden paylaşım izni bulunamadı. |
 | KPSS Tarih | Özgün kaynak bağlantısı | Deste açıklamasında ek yeniden paylaşım izni bulunamadı. |
