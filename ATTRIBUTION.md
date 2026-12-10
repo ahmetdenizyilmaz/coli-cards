@@ -44,3 +44,11 @@ Ankenning vocabulary, https://github.com/xenohunter/ankenning · Phil Filippak (
 ## Diğer kaynaklar
 
 AnkiWeb’deki sınav ve İngilizce desteleri için yalnızca yayıncıların özgün sayfalarına bağlantı verilir. Bu depoda onların kart dosyaları veya görselleri bulunmaz. Bu deponun lisansı bağlantı verilen üçüncü taraf eserlere uygulanmaz. [Kaynaklara ilişkin dağıtım kaydı](DISTRIBUTION.md).
+
+## Fransızca, İtalyanca, Rusça ve Arapça
+
+Phil Filippak’ın Ankenning verisinden günlük yaşam konuları seçildi. Coli için soru ve yanıt yüzleri ile araç takımı özetleri hazırlandı. Kelime verileri ve uyarlamaları [CC BY-SA 4.0](https://github.com/xenohunter/ankenning/blob/master/data/LICENSE.md), kaynak şablon kodu [MIT](https://github.com/xenohunter/ankenning/blob/master/LICENSE) lisanslıdır.
+
+## Japonca–Türkçe · JLPT N4
+
+Japonca yazım, Türkçe karşılık ve hiragana okunuşları [Ozgurpatii’nin yayımladığı N4 listesinden](https://github.com/Ozgurpatii/jlpt-n4-turkce-anki) Coli kartlarına dönüştürüldü. [MIT lisansı](https://github.com/Ozgurpatii/jlpt-n4-turkce-anki/blob/main/LICENSE) ve Jamie Sinclair’in 2020 telif bildirimi pakette yer alır.

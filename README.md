@@ -19,6 +19,11 @@ TUS, YKS, KPSS ve yabancı dil çalışanlar için Türkçe desteler. Coli’de 
 | İngilizce · Sık Karıştırılan Kelimeler | 60 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/Ingilizce-Karistirilan-Kelimeler.flashpack) |
 | Almanca–Türkçe · Günlük Yaşam | 1228 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.3/decks/Almanca-Turkce-Gunluk-Yasam.flashpack) |
 | İspanyolca–Türkçe · Günlük Yaşam | 1211 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.3/decks/Ispanyolca-Turkce-Gunluk-Yasam.flashpack) |
+| Fransızca–Türkçe · Günlük Yaşam | 1890 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.4/decks/Fransizca-Turkce-Gunluk-Yasam.flashpack) |
+| İtalyanca–Türkçe · Günlük Yaşam | 1895 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.4/decks/Italyanca-Turkce-Gunluk-Yasam.flashpack) |
+| Rusça–Türkçe · Günlük Yaşam | 1906 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.4/decks/Rusca-Turkce-Gunluk-Yasam.flashpack) |
+| Arapça–Türkçe · Günlük Yaşam | 1907 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.4/decks/Arapca-Turkce-Gunluk-Yasam.flashpack) |
+| Japonca–Türkçe · JLPT N4 | 668 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.4/decks/Japonca-Turkce-JLPT-N4.flashpack) |
 
 Türkçe sorularında beş seçenekten birini belirleyin. Yanıtı açtığınızda doğru seçenek ve gerekçesi görünür. Matematik kartlarının arka yüzünde işlem adımları yer alır. Harita kartlarında işaretli yeri adlandırıp maskeyi açın. İngilizce kelime çiftlerinde iki seçenekten cümleye uyanı bulup Türkçe anlamını ve karşı örneği inceleyin.
 
@@ -36,10 +41,12 @@ Kaynak **[Ankenning](https://github.com/xenohunter/ankenning)**, hazırlayan **P
 
 Bu iki Coli paketinde ön yüzde kelimeyi örnek cümlesiyle görürsün. Yanıtı açtığında aynı cümle ekranda kalır. Altında kelimenin Türkçe karşılığı, kaynakta varsa cümlenin çevirisi, diğer örnek ve sözcüğün biçimleri ayrı bölümlerde yer alır. Temel kelimeler, günlük ifadeler, zaman, yiyecek, alışveriş, şehir, ulaşım ve acil durumlar olmak üzere sekiz konu seçildi. Yayıncı örnekleri yapay zekâ desteğiyle hazırladığını belirtiyor. [Almanca kaynağı](https://xenohunter.github.io/ankenning/decks/german-for-turkish-speakers/) · [İspanyolca kaynağı](https://xenohunter.github.io/ankenning/decks/spanish-for-turkish-speakers/) · [Lisans ve atıf](ATTRIBUTION.md).
 
+Fransızca, İtalyanca, Rusça ve Arapça destelerinde de sözcük ve örnek ön yüzde, Türkçe anlamı arka yüzde yer alır. Japonca N4 destesinde yanıtı açtığınızda Türkçe karşılığı ve hiragana okunuşu görünür. [Kaynaklar ve lisanslar](ATTRIBUTION.md).
+
 ## Coli’ye ekleme
 
 1. Coli’de **Desteler → Deste ekle** seçeneğine dokunun. GitHub adresi hazır gelir. Kataloğu **+ → GitHub veya indirme bağlantısı** yolundan da açabilirsiniz.
-2. İstediğiniz destenin yanındaki **İndir** düğmesine dokunun. Daha önce indirdiğiniz Türkçe destesini yeni sürüme geçirmek için aynı desteyi yeniden indirip **Yüklü desteyi değiştir** seçeneğini onaylayın. Yayıncıdan indirilen `.apkg` dosyalarını **Dosyalardan içe aktar** ile açabilirsiniz.
+2. İstediğiniz destenin yanındaki **İndir** düğmesine dokunun. Daha önce indirdiğiniz Türkçe destesini yeni sürüme geçirmek için aynı desteyi yeniden indirip **Yüklü desteyi değiştir** seçeneğini onaylayın. Kendi `.apkg` dosyalarınızı **Dosyalardan içe aktar** ile açabilirsiniz.
 3. İçe aktarma ekranını kontrol edip onaylayın. İndirilen kartlar çevrimdışı çalışır.
 
 ```text
@@ -50,33 +57,6 @@ Dosyayı iPhone'un **Dosyalar** uygulamasına indirerek **Dosyalardan içe aktar
 
 [İngilizce kelime paketinin sabit indirme bağlantısı](https://github.com/ahmetdenizyilmaz/coli-cards/releases/download/v2026.11.29/Ingilizce-Baglamda-Kelimeler.flashpack) ve [SHA-256 özeti](SHA256SUMS.txt).
 
-## Yayıncıdan indir
-
-Bu topluluk desteleri özgün yayıncılarının sayfalarından indirilebilir. [AnkiWeb'in Shared Deck License koşulları](https://ankiweb.net/account/terms), kişisel çalışmaya izin verir ve yeniden yayımlama için hak sahibinin açık iznini gerektirir. İlgili kaynaktan `.apkg` dosyasını indirip Colliculi'de **Dosyalardan içe aktar / Import from Files** ile kullanabilirsiniz.
-
-### TUS, YKS ve YDS için seçilen Anki desteleri
-
-| Deste | Not sayısı | Ne çalıştırır? | İndir |
-| --- | ---: | --- | --- |
-| AYT Edebiyat · Sanatçılar, Eserler ve Akımlar | 419 | Şiirden sanatçıyı, eserden yazarı ve edebî akımın temsilcilerini hatırlama. | [Yayıncıdan indir](https://ankiweb.net/shared/info/1303591923) |
-| TYT Coğrafya · Harita ve Kavramlar | 127 | Haritada çöller, boğazlar ve kanallar. Kartların bir bölümünde işaretli alanı tahmin edersin. | [Yayıncıdan indir](https://ankiweb.net/shared/info/142360030) |
-| TYT–AYT Kimya · Görsel Tekrar | 113 | Bileşikler, polimerler ve geri dönüşüm sembolleri için görsel maskeleme ve boşluk doldurma. | [Yayıncıdan indir](https://ankiweb.net/shared/info/449919358) |
-| TUS Anatomi · Esra’nın TUS Güncesi | 1982 | Damarların seyri ve yapıların komşulukları üzerine kısa Türkçe sorular ve Latince yapı adları. | [Yayıncıdan indir](https://ankiweb.net/shared/info/763568648) |
-| YDS ve e-YDS · Kelimeler ve Eş Anlamları | 274 | İngilizce sözcüğü gördükten sonra Türkçe karşılığını ve İngilizce eş anlamlılarını hatırlama. | [Yayıncıdan indir](https://ankiweb.net/shared/info/1837356750) |
-
-Not sayıları AnkiWeb’deki kaynak kaydı sayısıdır. Bir not, birden çok çalışma kartı üretebilir. Seçimde yayıncının örnekleri incelendi. TUS anatomi 2019, YKS desteleri 2020 tarihli topluluk çalışmalarıdır. Güncel sınav kapsamı için ilgili kılavuzu esas alın.
-
-### KPSS ve İngilizce kalıplar
-
-| Deste | Dil | Kaynak güncellemesi | Özgün indirme sayfası |
-| --- | --- | --- | --- |
-| English 750 Phrases | İngilizce–Türkçe | 23 Şubat 2025 | [EnglishAFL](https://ankiweb.net/shared/info/1894168800) |
-| KPSS Tarih | Türkçe | 23 Nisan 2020 | [AnkiWeb](https://ankiweb.net/shared/info/562403557) |
-| KPSS Coğrafya | Türkçe | 23 Nisan 2020 | [AnkiWeb](https://ankiweb.net/shared/info/106862157) |
-| KPSS Vatandaşlık | Türkçe | 23 Nisan 2020 | [AnkiWeb](https://ankiweb.net/shared/info/1241860732) |
-
-KPSS kaynakları 2020 tarihli topluluk desteleridir. Mevzuat, kurum bilgileri ve istatistikler güncellik kontrolü gerektirir. AnkiWeb indirme sırasında oturum açmanızı isteyebilir. Özgün dosyaların düzeni, yerel Colliculi uyarlamalarından farklı olabilir.
-
 ## Hata bildirme
 
 Yazım, çeviri veya içerik hataları için [Issues](https://github.com/ahmetdenizyilmaz/coli-cards/issues/new) üzerinden bildirim açın. Deste adı, kart kimliği ve önerdiğiniz düzeltmeyi ekleyin. Kart kimliğini Colliculi'deki kart ayrıntılarından bulabilirsiniz.
@@ -85,6 +65,6 @@ Uygulama deste listesini [catalog.json](catalog.json) dosyasından alır.
 
 ## English
 
-Download Coli study decks from the table above. The original KPSS packs cover the Lisans Genel Yetenek and Genel Kültür subjects. The separate KPSS publisher links lead to Turkish community decks from 2020.
+Download Coli study decks from the table above. The original KPSS packs cover the Lisans Genel Yetenek and Genel Kültür subjects. All catalog entries download a Coli package directly.
 
 Maintained by **Ahmet Deniz YILMAZ · ADYLabs**. [Attribution and adaptation details](ATTRIBUTION.md) · [License](LICENSE.md).

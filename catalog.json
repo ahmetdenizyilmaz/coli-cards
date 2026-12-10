@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-10",
   "repository": "https://github.com/ahmetdenizyilmaz/coli-cards",
-  "description": "Coli için indirilebilir desteler ve yayıncıların indirme sayfaları.",
+  "description": "Coli’ye doğrudan indirilebilen Türkçe çalışma desteleri.",
   "decks": [
     {
       "id": "coli-tus-farmakoloji-kitap-notlari",
@@ -105,63 +105,6 @@
       "license": "CC-BY-SA-4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
       "notes": "Kaynak kelime verisi yapay zekâ yardımıyla taslak hâline getirilmiş olup insan incelemesi sürmektedir."
-    },
-    {
-      "id": "englishafl-tr-context-phrases",
-      "title": "İngilizce · 750 Kalıp",
-      "languages": [
-        "en",
-        "tr"
-      ],
-      "audienceLanguage": "tr",
-      "cardsInLocalColliculiConversion": 750,
-      "status": "source-link-only",
-      "downloadURL": null,
-      "sourceURL": "https://ankiweb.net/shared/info/1894168800",
-      "sourceUpdated": "2025-02-23",
-      "redistribution": "Yeniden yayımlama izni doğrulanmadı. Özgün yayıncıdan indirilip kişisel kullanım için uygulamaya aktarılabilir."
-    },
-    {
-      "id": "kpss-ankiweb-562403557",
-      "title": "KPSS · Tarih",
-      "languages": [
-        "tr"
-      ],
-      "audienceLanguage": "tr",
-      "cardsInLocalColliculiConversion": 2408,
-      "status": "source-link-only",
-      "downloadURL": null,
-      "sourceURL": "https://ankiweb.net/shared/info/562403557",
-      "sourceUpdated": "2020-04-23",
-      "redistribution": "Yeniden yayımlama izni doğrulanmadı. Özgün yayıncıdan indirilip kişisel kullanım için uygulamaya aktarılabilir."
-    },
-    {
-      "id": "kpss-ankiweb-106862157",
-      "title": "KPSS · Coğrafya",
-      "languages": [
-        "tr"
-      ],
-      "audienceLanguage": "tr",
-      "cardsInLocalColliculiConversion": 1096,
-      "status": "source-link-only",
-      "downloadURL": null,
-      "sourceURL": "https://ankiweb.net/shared/info/106862157",
-      "sourceUpdated": "2020-04-23",
-      "redistribution": "Yeniden yayımlama izni doğrulanmadı. Özgün yayıncıdan indirilip kişisel kullanım için uygulamaya aktarılabilir."
-    },
-    {
-      "id": "kpss-ankiweb-1241860732",
-      "title": "KPSS · Vatandaşlık",
-      "languages": [
-        "tr"
-      ],
-      "audienceLanguage": "tr",
-      "cardsInLocalColliculiConversion": 1184,
-      "status": "source-link-only",
-      "downloadURL": null,
-      "sourceURL": "https://ankiweb.net/shared/info/1241860732",
-      "sourceUpdated": "2020-04-23",
-      "redistribution": "Yeniden yayımlama izni doğrulanmadı. Özgün yayıncıdan indirilip kişisel kullanım için uygulamaya aktarılabilir."
     },
     {
       "id": "coli-kpss-turkce-paragraf",
@@ -353,75 +296,99 @@
       "originalPackageURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.2/decks/Ispanyolca-Turkce-Gunluk-Yasam.apkg"
     },
     {
-      "id": "ankiweb-1303591923",
-      "title": "AYT Edebiyat · Sanatçılar, Eserler ve Akımlar",
-      "status": "source-link-only",
+      "id": "anki-2f991d0d43f9934f92a5c06d4ce86b20",
+      "title": "Fransızca–Türkçe · Günlük Yaşam",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "Fransizca-Turkce-Gunluk-Yasam.flashpack",
       "audienceLanguage": "tr",
       "languages": [
+        "fr",
         "tr"
       ],
-      "notes": 419,
-      "sourceUpdated": "2020-03-09",
-      "sourceURL": "https://ankiweb.net/shared/info/1303591923",
-      "downloadURL": null,
-      "description": "Şiirden sanatçıyı, eserden yazarı ve edebî akımın temsilcilerini hatırlama."
+      "revision": 2,
+      "cards": 1890,
+      "bytes": 432479,
+      "sha256": "a011148b7828d847fda955f926e21f4b71a03eb4f522ae6829de986e8a4c5795",
+      "sourceURL": "https://xenohunter.github.io/ankenning/decks/french-for-turkish-speakers/",
+      "license": "CC BY-SA 4.0",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.4/decks/Fransizca-Turkce-Gunluk-Yasam.flashpack"
     },
     {
-      "id": "ankiweb-142360030",
-      "title": "TYT Coğrafya · Harita ve Kavramlar",
-      "status": "source-link-only",
+      "id": "anki-056e0bb7924d4f81ff1a3222155f5686",
+      "title": "İtalyanca–Türkçe · Günlük Yaşam",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "Italyanca-Turkce-Gunluk-Yasam.flashpack",
       "audienceLanguage": "tr",
       "languages": [
+        "it",
         "tr"
       ],
-      "notes": 127,
-      "sourceUpdated": "2020-08-26",
-      "sourceURL": "https://ankiweb.net/shared/info/142360030",
-      "downloadURL": null,
-      "description": "Haritada çöller, boğazlar ve kanallar. Kartların bir bölümünde işaretli alanı tahmin edersin."
+      "revision": 2,
+      "cards": 1895,
+      "bytes": 424136,
+      "sha256": "b1e90d4da37837d9acb7f754fc067bf755a902568cb3a269146d07e7a1b93479",
+      "sourceURL": "https://xenohunter.github.io/ankenning/decks/italian-for-turkish-speakers/",
+      "license": "CC BY-SA 4.0",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.4/decks/Italyanca-Turkce-Gunluk-Yasam.flashpack"
     },
     {
-      "id": "ankiweb-449919358",
-      "title": "TYT–AYT Kimya · Görsel Tekrar",
-      "status": "source-link-only",
+      "id": "anki-c9c1baa1e929585e3809b6d8c138daf6",
+      "title": "Rusça–Türkçe · Günlük Yaşam",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "Rusca-Turkce-Gunluk-Yasam.flashpack",
       "audienceLanguage": "tr",
       "languages": [
+        "ru",
         "tr"
       ],
-      "notes": 113,
-      "sourceUpdated": "2020-08-26",
-      "sourceURL": "https://ankiweb.net/shared/info/449919358",
-      "downloadURL": null,
-      "description": "Bileşikler, polimerler ve geri dönüşüm sembolleri için görsel maskeleme ve boşluk doldurma."
+      "revision": 2,
+      "cards": 1906,
+      "bytes": 495597,
+      "sha256": "85d5cef258af8f1e93f1bdccc0353887004cbb6fd1d264b0136841c36973f169",
+      "sourceURL": "https://xenohunter.github.io/ankenning/decks/russian-for-turkish-speakers/",
+      "license": "CC BY-SA 4.0",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.4/decks/Rusca-Turkce-Gunluk-Yasam.flashpack"
     },
     {
-      "id": "ankiweb-763568648",
-      "title": "TUS Anatomi · Esra’nın TUS Güncesi",
-      "status": "source-link-only",
+      "id": "anki-8807c351c551b8f26c6995d432d9aa82",
+      "title": "Arapça–Türkçe · Günlük Yaşam",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "Arapca-Turkce-Gunluk-Yasam.flashpack",
       "audienceLanguage": "tr",
       "languages": [
+        "ar",
         "tr"
       ],
-      "notes": 1982,
-      "sourceUpdated": "2019-10-03",
-      "sourceURL": "https://ankiweb.net/shared/info/763568648",
-      "downloadURL": null,
-      "description": "Damarların seyri ve yapıların komşulukları üzerine kısa Türkçe sorular ve Latince yapı adları."
+      "revision": 2,
+      "cards": 1907,
+      "bytes": 465762,
+      "sha256": "497980810ab642846dae3cd21298e0dfb591ce172c1541a4185af5e7a258ec9f",
+      "sourceURL": "https://xenohunter.github.io/ankenning/decks/arabic-for-turkish-speakers/",
+      "license": "CC BY-SA 4.0",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.4/decks/Arapca-Turkce-Gunluk-Yasam.flashpack"
     },
     {
-      "id": "ankiweb-1837356750",
-      "title": "YDS ve e-YDS · Kelimeler ve Eş Anlamları",
-      "status": "source-link-only",
+      "id": "coli-jlpt-n4-tr",
+      "title": "Japonca–Türkçe · JLPT N4",
+      "status": "published",
+      "format": "flashpack",
+      "filename": "Japonca-Turkce-JLPT-N4.flashpack",
       "audienceLanguage": "tr",
       "languages": [
-        "en",
+        "ja",
         "tr"
       ],
-      "notes": 274,
-      "sourceUpdated": "2026-01-08",
-      "sourceURL": "https://ankiweb.net/shared/info/1837356750",
-      "downloadURL": null,
-      "description": "İngilizce sözcüğü gördükten sonra Türkçe karşılığını ve İngilizce eş anlamlılarını hatırlama."
+      "revision": 2,
+      "cards": 668,
+      "bytes": 66185,
+      "sha256": "a328fae578085d8c6cfa02d0734223adf9c79f1951d80ffc36833ca7d7be7ba3",
+      "sourceURL": "https://github.com/Ozgurpatii/jlpt-n4-turkce-anki",
+      "license": "MIT",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.4/decks/Japonca-Turkce-JLPT-N4.flashpack"
     }
   ]
 }
