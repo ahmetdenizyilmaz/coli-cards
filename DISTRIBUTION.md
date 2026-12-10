@@ -13,7 +13,9 @@ Topluluk destelerinin dağıtım koşulları 29 Kasım 2026’da kontrol edildi.
 | KPSS Tarih | Özgün kaynak bağlantısı | Deste açıklamasında ek yeniden paylaşım izni bulunamadı. |
 | KPSS Coğrafya | Özgün kaynak bağlantısı | Deste açıklamasında ek yeniden paylaşım izni bulunamadı. |
 | KPSS Vatandaşlık | Özgün kaynak bağlantısı | Deste açıklamasında ek yeniden paylaşım izni bulunamadı. |
+| Ankenning · Almanca ve İspanyolca | İndirilebilir Anki paketleri | [Kelime verisinin lisansı](https://github.com/xenohunter/ankenning/blob/master/data/LICENSE.md) ve şablonun MIT lisansı paketlerde belirtilmiştir. |
+| AYT Edebiyat, TYT Coğrafya, TYT–AYT Kimya, Esra’nın TUS Güncesi Anatomi, YDS ve e-YDS | Özgün yayıncı bağlantıları | 10 Aralık 2026’da açıklamalar ve örnekler incelendi. İndirme yayıncının AnkiWeb sayfasındandır. |
 
-[AnkiWeb koşullarının](https://ankiweb.net/account/terms) “Shared Deck License” bölümü kişisel çalışmaya izin verir. Yeniden yükleme, yayımlama ve yeniden dağıtım için hak sahibinin açık izni gerekir. Bir yayıncı deste açıklamasında ek haklar verebilir. Bu dört kaynak için böyle bir izin doğrulanmadı.
+[AnkiWeb koşullarının](https://ankiweb.net/account/terms) “Shared Deck License” bölümü kişisel çalışmaya izin verir. Yeniden yükleme, yayımlama ve yeniden dağıtım için hak sahibinin açık izni gerekir. Bir yayıncı deste açıklamasında ek haklar verebilir. Bu AnkiWeb kaynakları için böyle bir izin doğrulanmadı.
 
 Hak sahibinin Colliculi uyarlamasının GitHub üzerinden açık dağıtımına izin verdiği doğrulanırsa ilgili paket ve atıf bilgileri bir sonraki sürüme eklenebilir. İzin, paket içindeki üçüncü taraf görselleri ve alıntıları da kapsamalıdır.

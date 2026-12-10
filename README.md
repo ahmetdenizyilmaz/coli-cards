@@ -1,6 +1,6 @@
 # Coli Cards
 
-TUS farmakoloji, Türkçe konuşanlar için İngilizce kelime bilgisi ve KPSS çalışma desteleri. Coli’de **Deste ekle** düğmesine dokunup istediğin destenin yanındaki **İndir** seçeneğini kullanabilirsin.
+TUS, YKS, KPSS ve yabancı dil çalışanlar için Türkçe desteler. Coli’de **Deste ekle** düğmesine dokunup istediğin destenin yanındaki **İndir** seçeneğini kullanabilirsin.
 
 | Deste | Kart | İndir |
 | --- | ---: | --- |
@@ -17,6 +17,8 @@ TUS farmakoloji, Türkçe konuşanlar için İngilizce kelime bilgisi ve KPSS ç
 | KPSS · Türkiye ve Dünya — Genel Kültür | 64 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Genel-Kultur.flashpack) |
 | KPSS · Türkiye’yi Haritada Öğren | 40 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Turkiye-Haritasi.flashpack) |
 | İngilizce · Sık Karıştırılan Kelimeler | 60 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/Ingilizce-Karistirilan-Kelimeler.flashpack) |
+| Almanca–Türkçe · Günlük Yaşam | 1228 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.2/decks/Almanca-Turkce-Gunluk-Yasam.apkg) |
+| İspanyolca–Türkçe · Günlük Yaşam | 1211 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.2/decks/Ispanyolca-Turkce-Gunluk-Yasam.apkg) |
 
 Türkçe sorularında beş seçenekten birini belirleyin. Yanıtı açtığınızda doğru seçenek ve gerekçesi görünür. Matematik kartlarının arka yüzünde işlem adımları yer alır. Harita kartlarında işaretli yeri adlandırıp maskeyi açın. İngilizce kelime çiftlerinde iki seçenekten cümleye uyanı bulup Türkçe anlamını ve karşı örneği inceleyin.
 
@@ -29,6 +31,10 @@ TUS destesinde sekiz bölümden 1.790 kart ve bu sürüm için çizilen altı ş
 Ön yüzde İngilizce kelime ve kelimenin geçtiği bir cümle gösterilir. Yanıtı açınca önce kelimenin o cümledeki Türkçe karşılığı, ardından cümlenin Türkçe çevirisi görünür. Kaynakta yer alan diğer kullanımlar **Şu anlamlara da gelir** bölümünde örnekleriyle gösterilir. Ses ve telaffuz içeriği içermez. Konular arasında günlük yaşam, iş, eğitim, sağlık, seyahat ve teknoloji bulunur.
 
 Kaynak **[Ankenning](https://github.com/xenohunter/ankenning)**, hazırlayan **Phil Filippak**, veri sürümü **2026.11.01**. Kaynak ve bu Colliculi uyarlaması **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)** lisanslıdır. Yayıncı, kelime verisinin yapay zekâ yardımıyla taslak hâline getirildiğini ve insan incelemesinin sürdüğünü belirtiyor. [Kaynak ve değişiklik kaydı](ATTRIBUTION.md).
+
+## Almanca ve İspanyolca · Günlük Yaşam
+
+Bu iki Anki destesinin ön yüzünde yabancı dildeki kelime, arkasında Türkçe anlamı ve örnek cümleler yer alır. Temel kelimeler, günlük ifadeler, zaman, yiyecek, alışveriş, şehir, ulaşım ve acil durumlar olmak üzere sekiz konu seçildi. Yayıncı örnekleri yapay zekâ desteğiyle hazırladığını belirtiyor. [Almanca kaynağı](https://xenohunter.github.io/ankenning/decks/german-for-turkish-speakers/) · [İspanyolca kaynağı](https://xenohunter.github.io/ankenning/decks/spanish-for-turkish-speakers/) · [Lisans ve atıf](ATTRIBUTION.md).
 
 ## Coli’ye ekleme
 
@@ -44,9 +50,23 @@ Dosyayı iPhone'un **Dosyalar** uygulamasına indirerek **Dosyalardan içe aktar
 
 [İngilizce kelime paketinin sabit indirme bağlantısı](https://github.com/ahmetdenizyilmaz/coli-cards/releases/download/v2026.11.29/Ingilizce-Baglamda-Kelimeler.flashpack) ve [SHA-256 özeti](SHA256SUMS.txt).
 
-## Türkçe KPSS desteleri ve diğer yayıncı bağlantıları
+## Yayıncıdan indir
 
-Aşağıdaki dört destenin dosyaları burada yayımlanmamıştır. Kaynak açıklamalarında yeniden paylaşım izni bulunamadı. [AnkiWeb'in Shared Deck License koşulları](https://ankiweb.net/account/terms), kişisel çalışmaya izin verir ve yeniden yayımlama için hak sahibinin açık iznini gerektirir. İlgili kaynaktan `.apkg` dosyasını indirip Colliculi'de **Dosyalardan içe aktar / Import from Files** ile kullanabilirsiniz.
+Bu topluluk desteleri özgün yayıncılarının sayfalarından indirilebilir. [AnkiWeb'in Shared Deck License koşulları](https://ankiweb.net/account/terms), kişisel çalışmaya izin verir ve yeniden yayımlama için hak sahibinin açık iznini gerektirir. İlgili kaynaktan `.apkg` dosyasını indirip Colliculi'de **Dosyalardan içe aktar / Import from Files** ile kullanabilirsiniz.
+
+### TUS, YKS ve YDS için seçilen Anki desteleri
+
+| Deste | Not sayısı | Ne çalıştırır? | İndir |
+| --- | ---: | --- | --- |
+| AYT Edebiyat · Sanatçılar, Eserler ve Akımlar | 419 | Şiirden sanatçıyı, eserden yazarı ve edebî akımın temsilcilerini hatırlama. | [Yayıncıdan indir](https://ankiweb.net/shared/info/1303591923) |
+| TYT Coğrafya · Harita ve Kavramlar | 127 | Haritada çöller, boğazlar ve kanallar. Kartların bir bölümünde işaretli alanı tahmin edersin. | [Yayıncıdan indir](https://ankiweb.net/shared/info/142360030) |
+| TYT–AYT Kimya · Görsel Tekrar | 113 | Bileşikler, polimerler ve geri dönüşüm sembolleri için görsel maskeleme ve boşluk doldurma. | [Yayıncıdan indir](https://ankiweb.net/shared/info/449919358) |
+| TUS Anatomi · Esra’nın TUS Güncesi | 1982 | Damarların seyri ve yapıların komşulukları üzerine kısa Türkçe sorular ve Latince yapı adları. | [Yayıncıdan indir](https://ankiweb.net/shared/info/763568648) |
+| YDS ve e-YDS · Kelimeler ve Eş Anlamları | 274 | İngilizce sözcüğü gördükten sonra Türkçe karşılığını ve İngilizce eş anlamlılarını hatırlama. | [Yayıncıdan indir](https://ankiweb.net/shared/info/1837356750) |
+
+Not sayıları AnkiWeb’deki kaynak kaydı sayısıdır. Bir not, birden çok çalışma kartı üretebilir. Seçimde yayıncının örnekleri incelendi. TUS anatomi 2019, YKS desteleri 2020 tarihli topluluk çalışmalarıdır. Güncel sınav kapsamı için ilgili kılavuzu esas alın.
+
+### KPSS ve İngilizce kalıplar
 
 | Deste | Dil | Kaynak güncellemesi | Özgün indirme sayfası |
 | --- | --- | --- | --- |

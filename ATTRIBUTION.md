@@ -37,6 +37,10 @@ Yayıncının notu: Kelime verisi yapay zekâ yardımıyla taslak hâline getiri
 
 Kartlar da kendi kaynak ve lisans bağlantılarını içerir. Paylaşılan uyarlamalar aynı lisansa tabidir.
 
+## Ankenning · Almanca ve İspanyolca
+
+Ankenning vocabulary, https://github.com/xenohunter/ankenning · Phil Filippak (veri sürümü 2026.11.01). Ankenning’in kendi dışa aktarma aracıyla her dil için sekiz konu seçildi. Kaynak kartların kelime ve örnek metinleri korundu. Paketlerin deste açıklamalarına atıf ve lisans metni eklendi. Kelime verisi [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), şablon kodu [MIT](https://github.com/xenohunter/ankenning/blob/master/LICENSE) lisanslıdır.
+
 ## Diğer kaynaklar
 
-EnglishAFL ve üç KPSS destesi için yalnızca yayıncıların özgün sayfalarına bağlantı verilir. Bu depoda onların kart dosyaları veya görselleri bulunmaz. Bu deponun lisansı bağlantı verilen üçüncü taraf eserlere uygulanmaz. [Kaynaklara ilişkin dağıtım kaydı](DISTRIBUTION.md).
+AnkiWeb’deki sınav ve İngilizce desteleri için yalnızca yayıncıların özgün sayfalarına bağlantı verilir. Bu depoda onların kart dosyaları veya görselleri bulunmaz. Bu deponun lisansı bağlantı verilen üçüncü taraf eserlere uygulanmaz. [Kaynaklara ilişkin dağıtım kaydı](DISTRIBUTION.md).

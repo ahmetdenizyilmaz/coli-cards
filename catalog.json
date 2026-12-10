@@ -307,6 +307,119 @@
       "sha256": "59afcdfa78d99db4206cc6aa2d869ebd5d2be48cac0831a640d7309381e4a962",
       "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/Ingilizce-Karistirilan-Kelimeler.flashpack",
       "contentReviewedOn": "2026-12-09"
+    },
+    {
+      "id": "anki-48ef823042af21543f818dd593620e7c",
+      "title": "Almanca–Türkçe · Günlük Yaşam",
+      "status": "published",
+      "format": "apkg",
+      "filename": "Almanca-Turkce-Gunluk-Yasam.apkg",
+      "audienceLanguage": "tr",
+      "languages": [
+        "de",
+        "tr"
+      ],
+      "revision": 1,
+      "cards": 1228,
+      "bytes": 265132,
+      "sha256": "1008c02dd7e5c66255458ee19f0bcbb510e2ba1f63d72bff2c1108366d1f51f9",
+      "topics": 8,
+      "sourceURL": "https://xenohunter.github.io/ankenning/decks/german-for-turkish-speakers/",
+      "sourceVersion": "2026.11.01",
+      "license": "CC BY-SA 4.0",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.2/decks/Almanca-Turkce-Gunluk-Yasam.apkg"
+    },
+    {
+      "id": "anki-a4e493fe7af67f7d5ee2a6c558c438c1",
+      "title": "İspanyolca–Türkçe · Günlük Yaşam",
+      "status": "published",
+      "format": "apkg",
+      "filename": "Ispanyolca-Turkce-Gunluk-Yasam.apkg",
+      "audienceLanguage": "tr",
+      "languages": [
+        "es",
+        "tr"
+      ],
+      "revision": 1,
+      "cards": 1211,
+      "bytes": 251409,
+      "sha256": "a919cef7d7d2e811436347927f35ac31b72023ae98e94d027d4f4e284d92538c",
+      "topics": 8,
+      "sourceURL": "https://xenohunter.github.io/ankenning/decks/spanish-for-turkish-speakers/",
+      "sourceVersion": "2026.11.01",
+      "license": "CC BY-SA 4.0",
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.2/decks/Ispanyolca-Turkce-Gunluk-Yasam.apkg"
+    },
+    {
+      "id": "ankiweb-1303591923",
+      "title": "AYT Edebiyat · Sanatçılar, Eserler ve Akımlar",
+      "status": "source-link-only",
+      "audienceLanguage": "tr",
+      "languages": [
+        "tr"
+      ],
+      "notes": 419,
+      "sourceUpdated": "2020-03-09",
+      "sourceURL": "https://ankiweb.net/shared/info/1303591923",
+      "downloadURL": null,
+      "description": "Şiirden sanatçıyı, eserden yazarı ve edebî akımın temsilcilerini hatırlama."
+    },
+    {
+      "id": "ankiweb-142360030",
+      "title": "TYT Coğrafya · Harita ve Kavramlar",
+      "status": "source-link-only",
+      "audienceLanguage": "tr",
+      "languages": [
+        "tr"
+      ],
+      "notes": 127,
+      "sourceUpdated": "2020-08-26",
+      "sourceURL": "https://ankiweb.net/shared/info/142360030",
+      "downloadURL": null,
+      "description": "Haritada çöller, boğazlar ve kanallar. Kartların bir bölümünde işaretli alanı tahmin edersin."
+    },
+    {
+      "id": "ankiweb-449919358",
+      "title": "TYT–AYT Kimya · Görsel Tekrar",
+      "status": "source-link-only",
+      "audienceLanguage": "tr",
+      "languages": [
+        "tr"
+      ],
+      "notes": 113,
+      "sourceUpdated": "2020-08-26",
+      "sourceURL": "https://ankiweb.net/shared/info/449919358",
+      "downloadURL": null,
+      "description": "Bileşikler, polimerler ve geri dönüşüm sembolleri için görsel maskeleme ve boşluk doldurma."
+    },
+    {
+      "id": "ankiweb-763568648",
+      "title": "TUS Anatomi · Esra’nın TUS Güncesi",
+      "status": "source-link-only",
+      "audienceLanguage": "tr",
+      "languages": [
+        "tr"
+      ],
+      "notes": 1982,
+      "sourceUpdated": "2019-10-03",
+      "sourceURL": "https://ankiweb.net/shared/info/763568648",
+      "downloadURL": null,
+      "description": "Damarların seyri ve yapıların komşulukları üzerine kısa Türkçe sorular ve Latince yapı adları."
+    },
+    {
+      "id": "ankiweb-1837356750",
+      "title": "YDS ve e-YDS · Kelimeler ve Eş Anlamları",
+      "status": "source-link-only",
+      "audienceLanguage": "tr",
+      "languages": [
+        "en",
+        "tr"
+      ],
+      "notes": 274,
+      "sourceUpdated": "2026-01-08",
+      "sourceURL": "https://ankiweb.net/shared/info/1837356750",
+      "downloadURL": null,
+      "description": "İngilizce sözcüğü gördükten sonra Türkçe karşılığını ve İngilizce eş anlamlılarını hatırlama."
     }
   ]
 }
