@@ -17,8 +17,8 @@ TUS, YKS, KPSS ve yabancı dil çalışanlar için Türkçe desteler. Coli’de 
 | KPSS · Türkiye ve Dünya — Genel Kültür | 64 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Genel-Kultur.flashpack) |
 | KPSS · Türkiye’yi Haritada Öğren | 40 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/KPSS-Turkiye-Haritasi.flashpack) |
 | İngilizce · Sık Karıştırılan Kelimeler | 60 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.09.2/decks/Ingilizce-Karistirilan-Kelimeler.flashpack) |
-| Almanca–Türkçe · Günlük Yaşam | 1228 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.2/decks/Almanca-Turkce-Gunluk-Yasam.apkg) |
-| İspanyolca–Türkçe · Günlük Yaşam | 1211 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.2/decks/Ispanyolca-Turkce-Gunluk-Yasam.apkg) |
+| Almanca–Türkçe · Günlük Yaşam | 1228 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.3/decks/Almanca-Turkce-Gunluk-Yasam.flashpack) |
+| İspanyolca–Türkçe · Günlük Yaşam | 1211 | [⬇ İndir](https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.3/decks/Ispanyolca-Turkce-Gunluk-Yasam.flashpack) |
 
 Türkçe sorularında beş seçenekten birini belirleyin. Yanıtı açtığınızda doğru seçenek ve gerekçesi görünür. Matematik kartlarının arka yüzünde işlem adımları yer alır. Harita kartlarında işaretli yeri adlandırıp maskeyi açın. İngilizce kelime çiftlerinde iki seçenekten cümleye uyanı bulup Türkçe anlamını ve karşı örneği inceleyin.
 
@@ -34,7 +34,7 @@ Kaynak **[Ankenning](https://github.com/xenohunter/ankenning)**, hazırlayan **P
 
 ## Almanca ve İspanyolca · Günlük Yaşam
 
-Bu iki Anki destesinin ön yüzünde yabancı dildeki kelime, arkasında Türkçe anlamı ve örnek cümleler yer alır. Temel kelimeler, günlük ifadeler, zaman, yiyecek, alışveriş, şehir, ulaşım ve acil durumlar olmak üzere sekiz konu seçildi. Yayıncı örnekleri yapay zekâ desteğiyle hazırladığını belirtiyor. [Almanca kaynağı](https://xenohunter.github.io/ankenning/decks/german-for-turkish-speakers/) · [İspanyolca kaynağı](https://xenohunter.github.io/ankenning/decks/spanish-for-turkish-speakers/) · [Lisans ve atıf](ATTRIBUTION.md).
+Bu iki Coli paketinde ön yüzde kelimeyi örnek cümlesiyle görürsün. Yanıtı açtığında aynı cümle ekranda kalır. Altında kelimenin Türkçe karşılığı, kaynakta varsa cümlenin çevirisi, diğer örnek ve sözcüğün biçimleri ayrı bölümlerde yer alır. Temel kelimeler, günlük ifadeler, zaman, yiyecek, alışveriş, şehir, ulaşım ve acil durumlar olmak üzere sekiz konu seçildi. Yayıncı örnekleri yapay zekâ desteğiyle hazırladığını belirtiyor. [Almanca kaynağı](https://xenohunter.github.io/ankenning/decks/german-for-turkish-speakers/) · [İspanyolca kaynağı](https://xenohunter.github.io/ankenning/decks/spanish-for-turkish-speakers/) · [Lisans ve atıf](ATTRIBUTION.md).
 
 ## Coli’ye ekleme
 

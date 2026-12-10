@@ -39,7 +39,7 @@ Kartlar da kendi kaynak ve lisans bağlantılarını içerir. Paylaşılan uyarl
 
 ## Ankenning · Almanca ve İspanyolca
 
-Ankenning vocabulary, https://github.com/xenohunter/ankenning · Phil Filippak (veri sürümü 2026.11.01). Ankenning’in kendi dışa aktarma aracıyla her dil için sekiz konu seçildi. Kaynak kartların kelime ve örnek metinleri korundu. Paketlerin deste açıklamalarına atıf ve lisans metni eklendi. Kelime verisi [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), şablon kodu [MIT](https://github.com/xenohunter/ankenning/blob/master/LICENSE) lisanslıdır.
+Ankenning vocabulary, https://github.com/xenohunter/ankenning · Phil Filippak (veri sürümü 2026.11.01). Ankenning’in kendi dışa aktarma aracıyla her dil için sekiz konu seçildi. Coli paketlerinde kaynak kelime ve örnek metinleri korundu. İlk örnek ön yüze taşındı. Türkçe karşılık ve çeviri, ek örnek, sözcüğün biçimleri ve araç takımı özetleri için yeni bir kart düzeni hazırlandı. Kartların kaynak alanı veri lisansına ve yayıncıya bağlantı verir. Paketlerin deste açıklamalarına atıf ve lisans metni eklendi. Kelime verisi [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), şablon kodu [MIT](https://github.com/xenohunter/ankenning/blob/master/LICENSE) lisanslıdır.
 
 ## Diğer kaynaklar
 

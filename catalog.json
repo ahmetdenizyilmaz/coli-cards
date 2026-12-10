@@ -312,43 +312,45 @@
       "id": "anki-48ef823042af21543f818dd593620e7c",
       "title": "Almanca–Türkçe · Günlük Yaşam",
       "status": "published",
-      "format": "apkg",
-      "filename": "Almanca-Turkce-Gunluk-Yasam.apkg",
+      "format": "flashpack",
+      "filename": "Almanca-Turkce-Gunluk-Yasam.flashpack",
       "audienceLanguage": "tr",
       "languages": [
         "de",
         "tr"
       ],
-      "revision": 1,
+      "revision": 2,
       "cards": 1228,
-      "bytes": 265132,
-      "sha256": "1008c02dd7e5c66255458ee19f0bcbb510e2ba1f63d72bff2c1108366d1f51f9",
+      "bytes": 290184,
+      "sha256": "367d3d47c6a58a0d829f26b7d75dc28ecea8c25515d06dc1629a3bcab2e054db",
       "topics": 8,
       "sourceURL": "https://xenohunter.github.io/ankenning/decks/german-for-turkish-speakers/",
       "sourceVersion": "2026.11.01",
       "license": "CC BY-SA 4.0",
-      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.2/decks/Almanca-Turkce-Gunluk-Yasam.apkg"
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.3/decks/Almanca-Turkce-Gunluk-Yasam.flashpack",
+      "originalPackageURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.2/decks/Almanca-Turkce-Gunluk-Yasam.apkg"
     },
     {
       "id": "anki-a4e493fe7af67f7d5ee2a6c558c438c1",
       "title": "İspanyolca–Türkçe · Günlük Yaşam",
       "status": "published",
-      "format": "apkg",
-      "filename": "Ispanyolca-Turkce-Gunluk-Yasam.apkg",
+      "format": "flashpack",
+      "filename": "Ispanyolca-Turkce-Gunluk-Yasam.flashpack",
       "audienceLanguage": "tr",
       "languages": [
         "es",
         "tr"
       ],
-      "revision": 1,
+      "revision": 2,
       "cards": 1211,
-      "bytes": 251409,
-      "sha256": "a919cef7d7d2e811436347927f35ac31b72023ae98e94d027d4f4e284d92538c",
+      "bytes": 272532,
+      "sha256": "3fa574a4dafad2fbf2f0390ba2694931385749fdfd65e979925c1222c70cc74b",
       "topics": 8,
       "sourceURL": "https://xenohunter.github.io/ankenning/decks/spanish-for-turkish-speakers/",
       "sourceVersion": "2026.11.01",
       "license": "CC BY-SA 4.0",
-      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.2/decks/Ispanyolca-Turkce-Gunluk-Yasam.apkg"
+      "downloadURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.3/decks/Ispanyolca-Turkce-Gunluk-Yasam.flashpack",
+      "originalPackageURL": "https://raw.githubusercontent.com/ahmetdenizyilmaz/coli-cards/v2026.12.10.2/decks/Ispanyolca-Turkce-Gunluk-Yasam.apkg"
     },
     {
       "id": "ankiweb-1303591923",
