@@ -17,6 +17,7 @@ Topluluk destelerinin dağıtım koşulları 29 Kasım 2026’da kontrol edildi.
 | AYT Edebiyat, TYT Coğrafya, TYT–AYT Kimya, Esra’nın TUS Güncesi Anatomi, YDS ve e-YDS | Katalog dışında | 10 Aralık 2026’da açıklamalar ve örnekler incelendi. Yerel çalışma kayıtları saklanır. |
 | Ankenning · Fransızca, İtalyanca, Rusça ve Arapça | İndirilebilir Coli paketleri | CC BY-SA 4.0 kelime verileri. |
 | Japonca · JLPT N4 | İndirilebilir Coli paketi | Kaynak MIT lisansı ve telif bildirimi pakette yer alır. |
+| YKS Sayısal, AYT Sosyal, YDS ve YÖKDİL 1–1000 ve 1001–2000 | [Yayıncı bağlantıları ve yerel dönüştürücü](tools/anki/) | 14 Aralık 2026’da kontrol edildi. Bu dört paketi yeniden yayımlama izni doğrulanmadı. Özgün dosyalar, dönüştürülmüş kartlar ve görseller depoya veya uygulama kataloğuna eklenmedi. |
 
 [AnkiWeb koşullarının](https://ankiweb.net/account/terms) “Shared Deck License” bölümü kişisel çalışmaya izin verir. Yeniden yükleme, yayımlama ve yeniden dağıtım için hak sahibinin açık izni gerekir. Bir yayıncı deste açıklamasında ek haklar verebilir. Bu AnkiWeb kaynakları için böyle bir izin doğrulanmadı.
 

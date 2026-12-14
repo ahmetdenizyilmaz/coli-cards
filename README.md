@@ -57,6 +57,12 @@ Dosyayı iPhone'un **Dosyalar** uygulamasına indirerek **Dosyalardan içe aktar
 
 [İngilizce kelime paketinin sabit indirme bağlantısı](https://github.com/ahmetdenizyilmaz/coli-cards/releases/download/v2026.11.29/Ingilizce-Baglamda-Kelimeler.flashpack) ve [SHA-256 özeti](SHA256SUMS.txt).
 
+## AnkiWeb’den YKS ve YDS desteleri
+
+[YKS Sayısal](https://ankiweb.net/shared/info/412262718), [AYT Sosyal](https://ankiweb.net/shared/info/1086263185), [YDS ve YÖKDİL 1–1000](https://ankiweb.net/shared/info/1490081224) ve [YDS ve YÖKDİL 1001–2000](https://ankiweb.net/shared/info/1718428724) destelerini hazırlayanların sayfalarından indirebilirsin.
+
+Özgün `.apkg` dosyasını Coli’de doğrudan açabilir veya [çevrimdışı dönüştürücüyle](tools/anki/) bilgisayarında bir `.flashpack` hazırlayabilirsin. Kartlar ve görseller bilgisayarında kalır.
+
 ## Hata bildirme
 
 Yazım, çeviri veya içerik hataları için [Issues](https://github.com/ahmetdenizyilmaz/coli-cards/issues/new) üzerinden bildirim açın. Deste adı, kart kimliği ve önerdiğiniz düzeltmeyi ekleyin. Kart kimliğini Colliculi'deki kart ayrıntılarından bulabilirsiniz.
